@@ -1,0 +1,34 @@
+{
+  "paquete": "exp1_GRU",
+  "experimento": "Experimento 1 (original)",
+  "tipo": "GRU",
+  "optimizador": "rmsprop",
+  "learning_rate": 0.001,
+  "capas_recurrentes": 1,
+  "neuronas": 64,
+  "ventana_segundos": 30,
+  "horizonte_segundos": 3,
+  "n_caracteristicas": 23,
+  "semillas": [
+    42,
+    7,
+    123,
+    2026,
+    99
+  ],
+  "ensamble": "promedio de las predicciones de las 5 semillas",
+  "carga_media": 22.5083696994648,
+  "carga_desviacion": 15.510577897459472,
+  "umbral_carga_alta_pct": 40.0,
+  "umbral_alerta_pct": 30.75,
+  "tensorflow": "2.21.0",
+  "metricas_prueba": {
+    "RMSE_normalizado": 0.7881,
+    "RMSE_puntos_carga": 12.22,
+    "Precision": 0.327,
+    "Recall": 0.596,
+    "F1": 0.423,
+    "eventos_reales": 277,
+    "ventanas_en_movimiento": 2173
+  }
+}
