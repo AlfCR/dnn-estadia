@@ -6,6 +6,14 @@ data/
 *.pkl
 *.xlsx
 
+dataset/
+dataset_limpio/
+processed*/
+resultados_fase4/
+
+# Comprimidos
+*.zip
+
 # Excepto los CSV de docs
 !docs/*.csv
 
