@@ -8,9 +8,9 @@ Este proyecto utiliza dos redes neuronales recurrentes, **LSTM** y **GRU**, para
 
 | Fase | Qué se hizo | Dónde |
 | :--- | :--- | :--- |
-| 2. Datos | Limpieza y preparación de los datos | `src/preprocesamiento.py` |
-| 3. Modelos | Diseño y entrenamiento de LSTM y GRU | `src/modelos.py` |
-| 4. Validación | Ajuste, validación cruzada, métricas y alertas en dos experimentos | `notebooks/`, `E8_modelos_finales/` |
+| Datos | Limpieza y preparación de los datos | `src/preprocesamiento.py` |
+| Modelos | Diseño y entrenamiento de LSTM y GRU | `src/modelos.py` |
+| Validación | Ajuste, validación cruzada, métricas y alertas en dos experimentos | `notebooks/`, `E8_modelos_finales/` |
 
 **Experimento 1:** 18 viajes y 23 variables. **Experimento 2:** 49 viajes y 22 variables.
 
